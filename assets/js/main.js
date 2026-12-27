@@ -100,6 +100,7 @@
   // ---------- Typing effect ----------
   const typedEl = document.getElementById('typedText');
   const roles = [
+    'Freelancer',
     'Software Engineer',
     'Full-Stack Developer',
     'Data Engineer',
